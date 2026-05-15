@@ -140,3 +140,9 @@ No UI toolkits.
 
 Amirhossein Latifi Navid  
 Front-End Developer
+
+---
+
+## Contribution
+
+Deficiency 1: Fixed Accessibility issues (Lighthouse score to 90+) • Baseline: Implemented i18n language toggle (English/Chinese) + Cookie Banner + Privacy Policy page
